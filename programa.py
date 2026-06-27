@@ -63,5 +63,9 @@ while opcion !=5:
     elif opcion == 5:
         print("Haz salido del sistema...")
 
+
+        print("Se agregó una validación nueva")
+        print("Validación agregada")
+
         
 
